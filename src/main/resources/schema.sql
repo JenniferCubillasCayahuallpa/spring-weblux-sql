@@ -1,7 +1,10 @@
-CREATE TABLE IF NOT EXISTS customer (
-    id SERIAL PRIMARY KEY NOT NULL UNIQUE,
-    dni CHAR(8) NOT NULL UNIQUE,
-    first_name VARCHAR(100) NOT NULL,
-    last_name VARCHAR(100) NOT NULL,
-    state CHAR(1) NOT NULL
+CREATE TABLE IF NOT EXISTS product (
+    id SERIAL PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    description TEXT,
+    price NUMERIC(10,2),
+    stock INTEGER,
+    category VARCHAR(50),
+    brand VARCHAR(50),
+    status VARCHAR(1) DEFAULT 'A',
 );

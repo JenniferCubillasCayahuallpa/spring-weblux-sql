@@ -3,14 +3,13 @@ server:
 
 spring:
   r2dbc:
-    url: r2dbc:postgresql://ep-rough-dream-a5jgv01u-pooler.us-east-2.aws.neon.tech/sql?sslmode=require&channel_binding=require
-    username: user
-    password: password
+    url: r2dbc:postgresql://ep-twilight-pine-ank0miqq-pooler.c-6.us-east-1.aws.neon.tech/jennifer_cubillas_08?sslmode=require
+    username: neondb_owner
+    password: npg_cNK1ikrVy4SE
   sql:
     init:
-      mode: never # Crea la tabla automáticamente al iniciar
-      schema-locations: classpath:schema.sql # Archivo con la estructura de la tabla
-      data-locations: classpath:data.sql # Archivo con datos iniciales (opcional)
+      mode: never
+      schema-locations: classpath:schema.sql 
   logging:
     level:
       org.springframework.r2dbc: DEBUG
